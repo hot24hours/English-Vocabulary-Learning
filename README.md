@@ -20,10 +20,13 @@
 
 - 主要部署目標：Firebase
 - GitHub Pages：不啟用
-- Firebase project id：待確認
+- Firebase project id：ai-studying-99fb3
+- Firebase 連接檔：.firebaserc`r
+- irebase.json：待 APP 框架與部署輸出資料夾確定後建立
 
 ## 安全原則
 
 - 不寫入 secrets。
 - 不儲存學生姓名。
 - Firebase 正式資料需使用安全規則。
+
