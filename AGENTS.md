@@ -1,4 +1,4 @@
-﻿# English Vocabulary Learning — AGENTS.md
+# English Vocabulary Learning — AGENTS.md
 
 ## 專案入口
 
@@ -21,14 +21,14 @@ Obsidian vault：G:\我的雲端硬碟\AI\Obsidian Secondbrain
 - 專案工作室：G:\我的雲端硬碟\AI\Vocabulary Learning
 - GitHub：https://github.com/hot24hours/English-Vocabulary-Learning
 - Obsidian：G:\我的雲端硬碟\AI\Obsidian Secondbrain + 專案總管/English Vocabulary Learning/專案工作流程.md
-- Firebase：ai-studying-99fb3
+- Firebase：請使用者提供 project id 後再設定
 
 ## Firebase 設定
 
-- Firebase project id：ai-studying-99fb3
-- Firebase CLI 專案別名：default
-- 本機連接檔：.firebaserc
-- 尚未建立 firebase.json；等 APP 框架與部署輸出資料夾確定後再建立。
+- Firebase project id：請使用者提供
+- Firebase CLI 專案別名：請使用者自行設定
+- 本機連接檔：請使用者自行建立 `.firebaserc`
+- `firebase.json`：等 APP 框架與部署輸出資料夾確定後再建立
 
 ## 部署
 
@@ -62,4 +62,3 @@ Obsidian vault：G:\我的雲端硬碟\AI\Obsidian Secondbrain
 - 不要自動納入無關 git 變更。
 - 不要把 API key、token、密碼寫進 repo。
 - 不要儲存學生姓名；正式資料只用座號與班級代號。
-
